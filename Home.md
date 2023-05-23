@@ -1,8 +1,3 @@
-# wp-pasuit
-
-Wordpress theme for pasuit.nl, based on Parsa bootstrap theme and
-underscores. Hyperfocused on readability.
-
 # To do
 
 ## Refactor
