@@ -2,7 +2,7 @@
 
 ## Refactor
 
-- [ ] Integrate parsa source/theme structure with pasuit.
+- [x] Integrate parsa source/theme structure with pasuit.
 - [ ] Make custom functions DRY.
 
 ## Global
@@ -18,7 +18,7 @@
 
 ## Design
 
-- [ ] Fix mason.js on index pages.
+- [x] Fix mason.js on index pages.
 - [ ] On mobile: visually distinguish top of posts from post overviews
 - [ ] Use relative sizing of fonts
 - [ ] Optimize typography on different viewports
