@@ -2,26 +2,24 @@
 
 ## Refactor
 
-- [x] Integrate parsa source/theme structure with pasuit.
-- [ ] Make custom functions DRY.
+- [x] Integreer Parsa met pasuit.nl
+- [ ] Maak eigen functies DRY
 
 ## Global
 
-- [ ] Add "signalement" key word to page
-- [ ] On page SEO optimisation
-- [ ] Accessibility improvements
+- [ ] “Signalement” sleutelwoord toevoegen aan elke pagina
+- [ ] On page SEO optimaliseren
+- [ ] Toegankelijkheid van website verbeteren
 
 ## Metadata
 
 - [ ] Oorspronkelijk jaar van uitgave?
-- [ ] Aanvullende informatieregel
+- [ ] Aanvullende informatieregel voor dingefn die je nergens anders kwijt kan
 
 ## Design
 
-- [x] Fix mason.js on index pages.
-- [ ] On mobile: visually distinguish top of posts from post overviews
-- [ ] Use relative sizing of fonts
-- [ ] Optimize typography on different viewports
+- [ ] Op smartphone: visueel onderscheid bovenkant van bericht/berichtenoverzicht
+- [ ] Optimaliseer typografie op verschillende viewpoints (gebruik
 - [ ] Fix behavior of inline images (large screens vs. small screens)
 - [ ] Improve navbar (smaller brandname, fix spacing of dropdown)
 - [ ] Homepage: uniform book cover cards
@@ -29,17 +27,15 @@
 
 ## Features
 
-- [ ] Untranslated works filter
-- [ ] Previous/next post buttons
-- [ ] "Random" post button
-- [ ] Search function/filter
-- [ ] Guest author object
-- [ ] Book author object
-- [ ] Dynamic "colofon", esp. author listing
+- [ ] Zoekfunctie/filter
+- [ ] Filter onvertaalde werken
+- [ ] Vorige/volgend bericht buttons
+- [ ] "Random" bericht button
+- [ ] Bio’s van bespreker + besprekerobject
+- [ ] Bio’s van boekauteur + boekauteurobject
+- [ ] Automatisch updaten van ‘met bijdragen van’
 
 # Links
 
 - https://github.com/Automattic/_s
 - https://github.com/themefisher/parsa
-
-
