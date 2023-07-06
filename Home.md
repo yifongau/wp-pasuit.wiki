@@ -5,7 +5,7 @@
 - [x] Integreer Parsa met pasuit.nl
 - [ ] Maak eigen functies DRY
 
-## Global
+## Globaal
 
 - [ ] “Signalement” sleutelwoord toevoegen aan elke pagina
 - [ ] On page SEO optimaliseren
@@ -18,19 +18,20 @@
 
 ## Design
 
+- [ ] Homepage: uniforme layout van berichtenoverzicht/boekomslagen
 - [ ] Op smartphone: visueel onderscheid bovenkant van bericht/berichtenoverzicht
 - [ ] Optimaliseer typografie op verschillende viewpoints (gebruik
-- [ ] Fix behavior of inline images (large screens vs. small screens)
-- [ ] Improve navbar (smaller brandname, fix spacing of dropdown)
-- [ ] Homepage: uniform book cover cards
-- [ ] Post: scroll down marker
+- [ ] Verbeter weergave inline afbeeldingen (op kleine schermen)
+- [ ] Verbeter navbar (kleiner logo, spacing van dropdown menu)
 
-## Features
+
+## Functionaliteit
 
 - [ ] Zoekfunctie/filter
 - [ ] Filter onvertaalde werken
-- [ ] Vorige/volgend bericht buttons
-- [ ] "Random" bericht button
+- [ ] Vorige/volgend bericht knoppen
+- [ ] "Random" bericht knop
+- [ ] Bericht: scroll down/up knop
 - [ ] Bio’s van bespreker + besprekerobject
 - [ ] Bio’s van boekauteur + boekauteurobject
 - [ ] Automatisch updaten van ‘met bijdragen van’
